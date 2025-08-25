@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "453713937990",
+    "project_id": "simple-accounting-101",
+    "storage_bucket": "simple-accounting-101.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453713937990:android:5f69f1b08cae1717016c47",
+        "android_client_info": {
+          "package_name": "com.example.simple_accounting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5lf9MWm3xbH7jFDdTqtQPZWcABJL9tZA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
